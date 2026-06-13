@@ -1,0 +1,40 @@
+{
+  "name": "MyLynxApp",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "rspeedy build",
+    "dev": "rspeedy dev",
+    "format": "prettier --write .",
+    "lint": "eslint .",
+    "preview": "rspeedy preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@lynx-js/react": "0.121.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@lynx-js/preact-devtools": "5.0.1-20260525112551-dfe2d03",
+    "@lynx-js/qrcode-rsbuild-plugin": "0.4.7",
+    "@lynx-js/react-rsbuild-plugin": "0.16.3",
+    "@lynx-js/rspeedy": "0.14.5",
+    "@lynx-js/types": "3.7.0",
+    "@rsbuild/plugin-type-check": "1.2.4",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@types/react": "^18.3.31",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "eslint-plugin-react-refresh": "^0.4.26",
+    "globals": "^16.5.0",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.8.4",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.61.0",
+    "vitest": "^3.2.6"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}

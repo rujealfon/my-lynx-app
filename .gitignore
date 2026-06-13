@@ -1,0 +1,37 @@
+# Local
+.DS_Store
+*.local
+*.log*
+
+# Dist
+node_modules
+dist/
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# TypeScript
+*.tsbuildinfo
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/*.iml
+android/.idea/
+android/captures/
+android/.externalNativeBuild/
+android/.cxx/
+
+# iOS
+ios/Pods/
+ios/*.xcworkspace/
+ios/LearnLynx.xcworkspace/
+ios/*.xcuserstate
+ios/LearnLynx.xcodeproj/xcuserdata/
+ios/LearnLynx.xcodeproj/project.xcworkspace/xcuserdata/
+ios/DerivedData/
+ios/.build/
